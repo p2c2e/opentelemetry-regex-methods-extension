@@ -1,0 +1,5 @@
+# Rules for run-example.sh.
+# Both sides are Java regex and must match the entire string.
+
+io\.github\.p2c2e\.demo\.OrderService      = (place|cancel)Order
+io\.github\.p2c2e\.demo\.PaymentProcessor  = (charge|refund)

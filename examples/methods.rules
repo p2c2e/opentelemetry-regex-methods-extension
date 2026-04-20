@@ -1,0 +1,13 @@
+# regex-methods rules
+# Format: classRegex = methodRegex
+# Both are full Java regex; they must match the ENTIRE string.
+# Lines starting with # and blank lines are ignored.
+
+# Trace every public method under com.myco.service
+com\.myco\.service\..*                  = .*
+
+# Trace repository find/save/delete methods only
+com\.myco\.repo\..*(Repo|Repository)    = (find|save|delete|update).*
+
+# Trace anything under the processor package ending in "Handler"
+com\.myco\.processor\..*Handler         = .*
